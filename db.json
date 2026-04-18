@@ -1,0 +1,62 @@
+{
+  "categories": [
+    {
+      "nom": "Informatique",
+      "tva": 23,
+      "id": 1
+    },
+    {
+      "id": 2,
+      "nom": "Services",
+      "tva": 10
+    },
+    {
+      "id": 3,
+      "nom": "Formation",
+      "tva": 0
+    },
+    {
+      "nom": "test",
+      "tva": 40,
+      "id": 4
+    }
+  ],
+  "articles": [
+    {
+      "designation": "Ordinateur Portable",
+      "prix_unitaire": 85000,
+      "categorie_id": 1,
+      "id": 1
+    },
+    {
+      "designation": "Maintenance Réseau",
+      "prix_unitaire": 12000,
+      "categorie_id": 2,
+      "id": 2
+    },
+    {
+      "id": 3,
+      "designation": "Formation React JS",
+      "prix_unitaire": 3000,
+      "categorie_id": 3
+    },
+    {
+      "id": 4,
+      "designation": "Imprimante Laser",
+      "prix_unitaire": 2500,
+      "categorie_id": 1
+    },
+    {
+      "id": 5,
+      "designation": "Développement Web",
+      "prix_unitaire": 5000,
+      "categorie_id": 2
+    },
+    {
+      "designation": "test",
+      "prix_unitaire": 899,
+      "categorie_id": 4,
+      "id": 6
+    }
+  ]
+}
